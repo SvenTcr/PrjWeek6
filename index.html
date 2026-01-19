@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Better Banking Webapp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="block">
+    <h1>Beleggingen</h1>
+    <h2>Beschikbaar saldo: €<span id="beschikbaarSaldo">1000</span></h2>
+    <h3>Categorie belegging:</h3>
+        <select id="categorieen" onchange="updateProducten()">
+            <option value="">Selecteer een categorie</option>
+            <option value="aandelen">Aandelen</option>
+            <option value="crypto">Crypto</option>
+            <option value="etf">ETF</option>
+            <option value="vastgoed">Vastgoed</option>
+        </select>
+<h3>Kies product:</h3>
+    <select id="producten">
+        <option value="">Selecteer eerst een categorie</option>
+
+    <script src="app.js"></script>
+</body>
+</html>
